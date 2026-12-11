@@ -75,6 +75,8 @@ Required packages are listed in `requirements.txt` (all preinstalled in Colab): 
 
 **Background literature**
 - Abildso, C. G., Daily, S. M., Umstattd Meyer, M. R., Perry, C. K., & Eyler, A. (2023). Prevalence of meeting aerobic, muscle-strengthening, and combined physical activity guidelines during leisure time among adults, by rural-urban classification and region — United States, 2020. *Morbidity and Mortality Weekly Report, 72*(4). https://www.cdc.gov/mmwr/volumes/72/wr/mm7204a1.htm
+- Nikolaidis, P. T., & Knechtle, B. (2023).
+- Tao et al. (2024).
 
 **Software**
 - pandas, NumPy, Matplotlib, SciPy, statsmodels and scikit-learn (Python open-source libraries)
